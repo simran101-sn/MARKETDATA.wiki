@@ -97,8 +97,8 @@ The industry is also expected to witness an influx of new entrants, especially s
 MarketIntelo is a trusted market research and consulting firm, dedicated to delivering actionable insights across diverse industries. We specialize in offering comprehensive market intelligence reports that enable businesses to make strategic and well-informed decisions. Backed by a robust database of market information and a skilled team of analysts, MarketIntelo provides tailored solutions designed to meet the evolving needs of our clients.
 
 ## Contact Us
-Name: MarketIntelo Research Team
-Email: sales@marketintelo.com
-Website: www.marketintelo.com
-Phone: +1 909 414 1393
+Name: MarketIntelo Research Team 
+Email: sales@marketintelo.com 
+Website: www.marketintelo.com 
+Phone: +1 909 414 1393 
 Address: 500 East E Street, Ontario, CA 91764, United States
