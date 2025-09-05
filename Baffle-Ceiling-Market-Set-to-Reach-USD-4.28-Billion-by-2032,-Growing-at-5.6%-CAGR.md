@@ -30,18 +30,18 @@ While the outlook is positive, the baffle ceiling market faces certain challenge
 
 ## Market Segmentation
 ### By Material
-Metal: Durable and versatile, widely used in commercial and industrial applications.
+* Metal: Durable and versatile, widely used in commercial and industrial applications.
 
-Wood: Premium choice for hospitality, luxury residential, and cultural buildings.
+* Wood: Premium choice for hospitality, luxury residential, and cultural buildings.
 
-Others: Includes composites and fabric-based alternatives catering to niche applications.
+* Others: Includes composites and fabric-based alternatives catering to niche applications.
 
 ### By Application
-Commercial: Dominates the market with extensive use in offices, malls, airports, and educational institutions.
+* Commercial: Dominates the market with extensive use in offices, malls, airports, and educational institutions.
 
-Residential: Increasing penetration in luxury apartments and modern homes.
+* Residential: Increasing penetration in luxury apartments and modern homes.
 
-Industrial: Adoption in creative workspaces and semi-industrial office settings.
+* Industrial: Adoption in creative workspaces and semi-industrial office settings.
 
 ## By Region
 ### North America
