@@ -17,36 +17,36 @@ The ongoing development of smart cities, connected homes, and automated industri
 The increasing use of wireless devices is straining radio frequency (RF) networks, leading to congestion and interference issues. Li Fi offers an untapped spectrum bandwidth, alleviating pressure on RF networks and ensuring stable data transmission, especially in crowded spaces such as stadiums, airports, and convention centers.
 
 ## Market Segmentation
-## By Component
+### By Component
 The Li Fi lighting market is segmented into:
 
-### Hardware – Including LED transmitters, photodetectors, and controllers, hardware forms the backbone of Li Fi-enabled lighting systems.
+Hardware – Including LED transmitters, photodetectors, and controllers, hardware forms the backbone of Li Fi-enabled lighting systems.
 
-### Software – Encompassing communication protocols, data encryption, and analytics platforms, software ensures seamless data transmission and system optimization.
+Software – Encompassing communication protocols, data encryption, and analytics platforms, software ensures seamless data transmission and system optimization.
 
-## By Application
-## Key applications driving the Li Fi lighting market include:
+### By Application
+Key applications driving the Li Fi lighting market include:
 
-### Healthcare – Hospitals and clinics are increasingly adopting Li Fi lighting for secure data transmission, interference-free communication with medical devices, and energy-efficient lighting solutions.
+Healthcare – Hospitals and clinics are increasingly adopting Li Fi lighting for secure data transmission, interference-free communication with medical devices, and energy-efficient lighting solutions.
 
-### Commercial – Offices, retail spaces, and hospitality sectors leverage Li Fi to enhance connectivity, improve customer experience, and reduce energy consumption.
+Commercial – Offices, retail spaces, and hospitality sectors leverage Li Fi to enhance connectivity, improve customer experience, and reduce energy consumption.
 
-### Defense and Aerospace – Sensitive operations in defense facilities and aircraft cabins benefit from the high-speed, interference-free communication provided by Li Fi systems.
+Defense and Aerospace – Sensitive operations in defense facilities and aircraft cabins benefit from the high-speed, interference-free communication provided by Li Fi systems.
 
-### Industrial – Manufacturing units, warehouses, and logistics centers use Li Fi for real-time data tracking and automation in environments prone to RF interference.
+Industrial – Manufacturing units, warehouses, and logistics centers use Li Fi for real-time data tracking and automation in environments prone to RF interference.
 
-### Residential – Smart homes are embracing Li Fi for enhanced internet access, integrated home automation, and energy-efficient communication systems.
+Residential – Smart homes are embracing Li Fi for enhanced internet access, integrated home automation, and energy-efficient communication systems.
 
 ## By Region
-### North America – A leader in Li Fi adoption, supported by technological advancements, research initiatives, and a strong presence of IoT-driven solutions.
+North America – A leader in Li Fi adoption, supported by technological advancements, research initiatives, and a strong presence of IoT-driven solutions.
 
-### Europe – Growth is spurred by stringent energy regulations, increasing smart city projects, and government investments in digital infrastructure.
+Europe – Growth is spurred by stringent energy regulations, increasing smart city projects, and government investments in digital infrastructure.
 
-### Asia-Pacific – The fastest-growing market, driven by rapid urbanization, rising smartphone penetration, and infrastructural investments in countries like China, Japan, and India.
+Asia-Pacific – The fastest-growing market, driven by rapid urbanization, rising smartphone penetration, and infrastructural investments in countries like China, Japan, and India.
 
-### Middle East & Africa – Increasing awareness about energy conservation and secure communication is driving adoption in government, healthcare, and industrial sectors.
+Middle East & Africa – Increasing awareness about energy conservation and secure communication is driving adoption in government, healthcare, and industrial sectors.
 
-### Latin America – Growing investments in healthcare and commercial sectors, along with rising internet usage, are opening new avenues for Li Fi deployment.
+Latin America – Growing investments in healthcare and commercial sectors, along with rising internet usage, are opening new avenues for Li Fi deployment.
 
 ## Challenges in the Market
 Despite its promising potential, the Li Fi lighting market faces several challenges. The technology’s limited range and dependence on line-of-sight transmission can restrict its deployment in certain environments. High initial installation costs, compatibility issues with existing systems, and lack of standardized protocols also pose barriers to widespread adoption. Furthermore, awareness about the benefits of Li Fi remains low in developing regions, limiting market expansion.
