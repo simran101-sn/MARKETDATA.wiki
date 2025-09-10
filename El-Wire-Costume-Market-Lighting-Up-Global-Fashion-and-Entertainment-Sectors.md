@@ -85,7 +85,7 @@ While growth prospects are strong, the market faces challenges:
 
 **Maintenance and Durability Concerns**: Proper care is needed to maintain EL wire functionality, which may deter casual buyers.
 
-L**imited Awareness in Emerging Markets:** In regions where traditional costumes dominate, EL wire costumes are still relatively new.
+**Limited Awareness in Emerging Markets:** In regions where traditional costumes dominate, EL wire costumes are still relatively new.
 
 ## Future Outlook
 The EL wire costume market is poised for sustained growth, with a projected CAGR of 8.2% between 2024 and 2032. Innovation in materials, online retail expansion, and rising adoption in entertainment and festival sectors will continue to drive demand. Brands focusing on interactive, customizable, and visually appealing costume designs are expected to capture significant market share.
